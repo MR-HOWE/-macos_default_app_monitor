@@ -1,0 +1,17 @@
+# Logs
+*.log
+changes.log
+service.log
+service.error.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# macOS
+.DS_Store
