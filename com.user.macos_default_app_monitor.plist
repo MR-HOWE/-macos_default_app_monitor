@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
     <key>Label</key>
-    <string>com.user.lsmonitor</string>
+    <string>com.user.macos_default_app_monitor</string>
     <key>ProgramArguments</key>
     <array>
         <string>/Users/howe/Documents/00-my_doc/agy_project/macos_default_app_monitor/.venv/bin/python</string>
