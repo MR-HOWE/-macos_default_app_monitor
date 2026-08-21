@@ -7,7 +7,7 @@
     <key>ProgramArguments</key>
     <array>
         <string>/Users/howe/Documents/00-my_doc/agy_project/macos_default_app_monitor/.venv/bin/python</string>
-        <string>/Users/howe/Documents/00-my_doc/agy_project/macos_default_app_monitor/monitor.py</string>
+        <string>/Users/howe/Documents/00-my_doc/agy_project/macos_default_app_monitor/macos_default_app_monitor.py</string>
     </array>
     <key>RunAtLoad</key>
     <true/>
